@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo CSS</title>
+    <link rel="stylesheet" href="css_site.css">
+</head>
+<body>
+    <h1> Colégio Pedro II</h1>
+    <div class="caixa">
+        <h1>
+            Lohan Ramos
+        </h1>
+        <h1> Heitor Lamim</h1>
+        <button class="but">
+            Sobre nós
+        </button>
+        <p class="sobre"></p>
+    </div>
+    <script>
+        const text = document.querySelector('.sobre');
+       const butao = document.querySelector('.but');
+
+       butao.addEventListener('click',function(){
+            
+        text.textContent = 'Dois jovens programadores de 18 anos e 17 anos que proucuram melhorar seus codigos e aprender mais '
+        });
+    </script>
+</body>
+</html>
